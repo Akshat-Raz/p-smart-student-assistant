@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+  <body>
+
+  <h1>Smart Student Assistant</h1>
+
+  <!-- FEATURE 1: RESOURCE FILTER -->
+  <div id="resource-section">
+    <h2>Study Resources</h2>
+
+    <select id="categoryFilter">
+      <option value="All">All Categories</option>
+      <option value="Web">Web</option>
+      <option value="Study">Study</option>
+    </select>
+
+    <button onclick="renderResources()">Show Resources</button>
+
+    <ul id="resourceList"></ul>
+  </div>
+
+  <hr>
+
+  <!-- FEATURE 2: NOTES -->
+  <div id="notes-section">
+    <h2>My Study Notes</h2>
+
+    <textarea
+      id="noteInput"
+      placeholder="Write your study notes here..."
+      rows="5"
+      cols="40">
+    </textarea>
+
+    <br><br>
+
+    <button onclick="saveNote()">Save Note</button>
+    <button onclick="loadNote()">Load Note</button>
+
+    <p id="status"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
